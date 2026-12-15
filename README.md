@@ -109,3 +109,6 @@ python3 stream_receiver.py
 *Avec l'assistance technique de l'IA.*
 
 Licence **AGPL-3.0**. Usage personnel libre.
+## Sauvegarde et restauration
+
+Voir [RESTORE.md](RESTORE.md) pour les environnements, dépendances verrouillées, configuration privée, récupération de MediaMTX et limites de validation.

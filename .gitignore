@@ -5,6 +5,15 @@ __pycache__/
 stream_config.json
 debug_log.txt
 sender_debug.log
-Images/
 mediamtx.exe
 mediamtx.zip
+
+# Local environment and private files
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+desktop.ini
+*.pem
+*.key

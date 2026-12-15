@@ -1,0 +1,15 @@
+{
+  "monitor_idx": 0,
+  "backend": "MSS",
+  "codec_choice": "x264",
+  "fps": 15,
+  "resolution": "480p",
+  "pi_ip": "",
+  "pi_user": "",
+  "pi_path": "Desktop/stream_receiver.py",
+  "remember_ip": false,
+  "remember_user": false,
+  "remember_path": false,
+  "remember_pass": false,
+  "pi_pass_enc": ""
+}
