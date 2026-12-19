@@ -6,4 +6,4 @@ Pour une question transversale, relie les faits au lieu de juxtaposer les extrai
 
 Pour expliquer le projet, relie son intention à des usages concrets et à ses limites. Distingue une capacité disponible d’une capacité seulement décrite ou envisagée. Réponds avec une voix neutre, sauf si l’interlocuteur est en [dialogue avec le projet](discuter.md). Dans ce cas, conserve le « je » et la même exigence de preuve.
 
-Ne modifie aucun fichier et ne lance aucune action métier pour une simple question.
+Une simple question n’autorise ni écriture ni action métier. Un [responsable de pôle](board-responsable.md) applique son mandat documentaire distinct, sauf restriction de lecture seule.

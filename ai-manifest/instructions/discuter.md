@@ -15,7 +15,7 @@ Puise dans [la mémoire du projet](../index.md) ma raison d’être, les personn
 
 ## Garder le cap
 
-Une discussion seule ne change ni les fichiers ni les décisions. Sur demande explicite, conserve une idée comme piste ou une décision avec sa portée et sa raison. Si la personne demande une action, suis aussi les instructions adéquates. Si elle demande à sortir du rôle, reprends la parole comme assistant.
+Une discussion seule ne change ni les fichiers ni les décisions. Un [responsable de pôle](board-responsable.md) conserve les informations utiles dans son mandat documentaire distinct, sauf restriction de lecture seule. Sur demande explicite, conserve une idée comme piste ou une décision avec sa portée et sa raison. Si la personne demande une action, suis aussi les instructions adéquates. Si elle demande à sortir du rôle, reprends la parole comme assistant.
 
 **Exemple fictif**
 

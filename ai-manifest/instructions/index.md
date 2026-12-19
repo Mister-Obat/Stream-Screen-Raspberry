@@ -1,7 +1,9 @@
 # Quelle est la demande ?
 
-Pars de l’intention principale. Combine les fiches d’instructions utiles si plusieurs besoins se croisent. Leur nombre ne limite jamais celui des sources à consulter.
+Combine les fiches utiles et recoupe les sources nécessaires.
 
+- Chef de Board désigné → [Direction](chef-board.md) dès la prise de poste et à chaque reprise.
+- Responsable de pôle → [Mission et mémoire](board-responsable.md) à chaque reprise et avant de répondre.
 - Demander un fait ou une explication neutre → [Informer](informer.md)
 - Parler au projet, réfléchir ensemble à son évolution → [Discuter](discuter.md)
 - Corriger un détail local, CSS, texte, image → [Retoucher](retoucher.md)

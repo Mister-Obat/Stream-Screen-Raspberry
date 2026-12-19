@@ -17,6 +17,6 @@ Pour un renommage, cherche aussi types, chaînes, imports dynamiques, réexporta
 
 ## Avant livraison
 
-Relis les modifications sensibles. Si un outil renvoie un résultat étonnamment court ou incohérent, vérifie le périmètre et la troncature avec une requête ciblée. Exécute les contrôles pertinents du projet, dont typage, analyse statique, tests ciblés et compilation si nécessaire. Vérifie le cas demandé et les régressions plausibles. Corrige les échecs liés au changement puis rejoue les contrôles. Signale tout contrôle absent, impossible ou encore en défaut.
+Lance d’abord la commande de vérification indiquée dans [l’index local](../index.md), s’il en donne une. Relis les modifications sensibles. Si un outil renvoie un résultat étonnamment court ou incohérent, vérifie le périmètre et la troncature avec une requête ciblée. Exécute les contrôles pertinents du projet, dont typage, analyse statique, tests ciblés et compilation si nécessaire. Vérifie le cas demandé et les régressions plausibles. Corrige les échecs liés au changement puis rejoue les contrôles. Signale tout contrôle absent, impossible ou encore en défaut.
 
 Actualise les contrats, décisions, exemples et chemins touchés par une évolution durable. Si le comportement diverge de l’intention, conserve la distinction jusqu’à vérification.
